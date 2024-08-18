@@ -1,4 +1,4 @@
-# <img src='https://raw.githubusercontent.com/cefet-rj-dal/heimdall/master/inst/logo.png' align='centre' height='150' width='129'/> Heimdall 
+# <img src='https://raw.githubusercontent.com/cefet-rj-dal/heimdall/master/inst/logo.png' align='centre' height='150' width='182'/> Heimdall - Drift Adaptable Models
 
 <!-- badges: start -->
 ![GitHub Repo stars](https://img.shields.io/github/stars/cefet-rj-dal/heimdall?logo=Github)
